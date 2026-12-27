@@ -75,10 +75,16 @@
         </nav>
 
         <!-- Primary CTA -->
-        <div class="flex items-center gap-3">
+        <div class="flex items-center gap-2 sm:gap-3">
+          <div class="flex items-center rounded-xl border border-slate-300 overflow-hidden text-xs sm:text-sm font-bold" role="group" aria-label="Bahasa / Language">
+            <button type="button" id="lang-id" class="px-2.5 py-2.5 transition">ID</button>
+            <span class="text-slate-300">|</span>
+            <button type="button" id="lang-en" class="px-2.5 py-2.5 transition">EN</button>
+          </div>
+          
           <a href="https://toefl.dedibae.my.id" target="_blank" rel="noopener"
              class="inline-flex items-center gap-2 bg-navy-900 hover:bg-blue-800 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-md hover:shadow-lg transition">
-            <span>Daftar Test TOEFL</span>
+            <span class="hidden min-[480px]:inline">Daftar Test TOEFL</span>
             <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
           </a>
         </div>
@@ -621,6 +627,62 @@
 
   <script>
     lucide.createIcons();
+  </script>
+
+  <script>
+    // ID | EN language toggle (default Indonesian, persisted)
+    (function () {
+      var EN = {"Tentang & Legalitas": "About & Legal Status", "Program Belajar": "Study Programs", "Mitra & Rekam Jejak": "Partners & Track Record", "Tim Pengajar": "Teaching Team", "Lokasi": "Location", "Daftar Test TOEFL": "Register for TOEFL Test", "Lembaga Resmi Terdaftar Kemendikbud • NPSN: K5668905": "Officially Registered with the Ministry of Education • NPSN: K5668905", "Pusat Pelatihan Bahasa Inggris & Penyelenggara Tes TOEFL Terpercaya di Sulawesi Selatan Palopo Indonesia": "A Trusted English Training Center & TOEFL Test Provider in Palopo, South Sulawesi, Indonesia", "Berdiri sejak 2014,": "Established in 2014,", "menghadirkan program kursus bahasa Inggris berbasis komunikasi aktif dan layanan": "offers English courses based on active communication and", "untuk mahasiswa, dosen, profesional, dan instansi di Sulawesi Selatan, Kota Palopo.": "services for students, lecturers, professionals, and institutions in Palopo, South Sulawesi.", "Registrasi TOEFL PBT Prediction": "Register for the TOEFL PBT Prediction", "Konsultasi Kelas via WhatsApp": "Ask About Classes via WhatsApp", "Tahun Pendirian Lembaga": "Year Established", "2.060+": "2,060+", "Sertifikat TOEFL Diterbitkan": "TOEFL Certificates Issued", "9 Program": "9 Programs", "Kelas Reguler, Privat & In-House": "Regular, Private & In-House Classes", "Nomor Pokok Sekolah Nasional": "National School Identification Number", "Profil & Legalitas Resmi": "Official Profile & Legal Status", "Membangun Kompetensi Bahasa Inggris Berstandar Global di Sulawesi Selatan": "Building Global-Standard English Competence in South Sulawesi", "Lembaga Pendidikan dan Pelatihan": "The education and training institution", "didirikan pada": "was founded on", "10 November 2014": "10 November 2014", "di Kota Palopo sebagai jawaban atas tingginya kebutuhan penguasaan bahasa Inggris untuk dunia akademik, beasiswa internasional, dan persaingan dunia kerja.": "in Palopo City in response to the strong demand for English proficiency for academia, international scholarships, and the competitive job market.", "Visi Lembaga": "Our Vision", "Menjadi pusat pengembangan ilmu pengetahuan dan peningkatan kualitas Sumber Daya Manusia yang berakhlak mulia, cerdas, kreatif, inovatif, serta memiliki kecakapan berbahasa Inggris yang aktif dan bermanfaat.": "To become a center for knowledge development and for improving human resources who are noble in character, intelligent, creative, and innovative, with active and useful English proficiency.", "Misi Utama": "Our Mission", "Menyelenggarakan kursus dan pelatihan bahasa Inggris nonformal dengan pendekatan ilmiah dan komunikatif.": "To provide non-formal English courses and training with a scientific and communicative approach.", "Mengembangkan terapan keahlian bahasa Inggris bagi pelajar, mahasiswa, dan profesional instansi.": "To develop applied English skills for school students, university students, and institutional professionals.", "Menjadi rujukan utama pembelajaran TOEFL serta penyelenggara tes TOEFL Institutional yang kredibel di Kota Palopo dan Luwu Raya.": "To become the leading reference for TOEFL preparation and a credible institutional TOEFL test provider in Palopo City and Greater Luwu.", "Legalitas & Badan Hukum": "Legal Status & Legal Entity", "Terdaftar Resmi Pemerintah Republik Indonesia": "Officially Registered with the Government of the Republic of Indonesia", "Nomor Pokok Sekolah Nasional (NPSN)": "National School Identification Number (NPSN)", "SK Kementerian Hukum & HAM RI": "Decree of the Ministry of Law and Human Rights of Indonesia", "No. AHU-0017102.AH.01.07. Tahun 2017": "No. AHU-0017102.AH.01.07. Year 2017", "Akta Notaris Pendirian": "Notarial Deed of Establishment", "Akta Notaris No. 164 (27 November 2017)": "Notarial Deed No. 164 (27 November 2017)", "Izin Operasional Dinas Pendidikan": "Operating License from the Education Office", "Terdaftar Resmi sejak 8 November 2018": "Officially registered since 8 November 2018", "Kegunaan Sertifikat TOEFL ULES:": "Uses of the ULES TOEFL Certificate:", "Telah digunakan oleh lebih dari 2.060 peserta untuk syarat kelulusan/wisuda (S1–S3), pendaftaran beasiswa dalam & luar negeri, seleksi CPNS, BUMN, instansi pemerintah, hingga seleksi pasukan perdamaian PBB (sesuai kebijakan masing-masing instansi tujuan).": "Used by more than 2,060 participants for graduation requirements (bachelor's to doctoral), domestic and international scholarship applications, civil service (CPNS), state-owned enterprise, and government agency selection, and even UN peacekeeping force selection (subject to each destination institution's policy).", "Kurikulum & Pelatihan": "Curriculum & Training", "Program Unggulan ULES": "ULES Featured Programs", "Tersedia dalam pilihan": "Available as", ", serta": ", and", "untuk instansi dan kampus.": "for institutions and campuses.", "Pelatihan intensif strategi pengerjaan soal": "Intensive training in test-taking strategies for", "dan": "and", ", dan": ", and", "untuk meraih target skor optimal.": "to achieve your target score.", "Info Jadwal & Biaya": "Schedule & Fees", "Paling Diminati": "Most Popular", "Tes prediksi TOEFL berbasis Paper-Based Test (skala skor 310–677) lengkap dengan penerbitan sertifikat resmi ber-NPSN untuk kebutuhan akademik dan melamar kerja.": "A TOEFL prediction test based on the Paper-Based Test (score scale 310–677), complete with an official NPSN-registered certificate for academic and job application needs.", "Daftar Online Sekarang": "Register Online Now", "Kelas praktik berbicara aktif yang memadukan kelancaran komunikasi sehari-hari dengan ketepatan tata bahasa Inggris secara alami dan percaya diri.": "An active speaking practice class combining everyday communication fluency with accurate English grammar, naturally and confidently.", "Pengembangan keterampilan komunikasi lisan sekaligus penulisan esai, korespondensi, dan penyusunan paragraf akademik yang terstruktur.": "Developing oral communication skills alongside essay writing, correspondence, and structured academic paragraph writing.", "Memperkaya kosakata ekspresif dan ungkapan idiomatik penutur asli (": "Enriching expressive vocabulary and native-speaker idiomatic expressions (", ") untuk percakapan dinamis dan presentasi.": ") for dynamic conversation and presentations.", "Program khusus bagi dokter, perawat, dosen, pimpinan perbankan, aparat, dan eksekutif dengan materi yang disesuaikan dengan kebutuhan profesi.": "A special program for doctors, nurses, lecturers, banking leaders, officials, and executives, with materials tailored to professional needs.", "7. English for Seamen (Pelaut)": "7. English for Seamen", "Pelatihan bahasa Inggris maritim, istilah pelayaran internasional, komunikasi kru kapal, dan persiapan wawancara kerja perusahaan pelayaran.": "Maritime English training covering international shipping terminology, ship crew communication, and preparation for shipping company job interviews.", "Pembelajaran bahasa Inggris interaktif dan menyenangkan bagi siswa usia dini dan sekolah dasar untuk membangun pelafalan serta keberanian berbicara sejak dini.": "Interactive and fun English learning for young and elementary school students, building pronunciation and speaking confidence from an early age.", "9. Kelas Kantoran (ICT & Office)": "9. Office Skills Class (ICT & Office)", "Pelatihan keterampilan komputer perkantoran (Microsoft Office & literasi digital kerja) bagi staf administrasi instansi pemerintah, swasta, dan lulusan baru.": "Office computer skills training (Microsoft Office & workplace digital literacy) for administrative staff of government and private institutions, and new graduates.", "Kemitraan & Kepercayaan": "Partnerships & Trust", "Mitra Perguruan Tinggi & Instansi": "University & Institution Partners", "ULES telah dipercaya menjalin Nota Kesepahaman (MoU) dan menyelenggarakan pelatihan in-house maupun tes TOEFL bersama berbagai institusi terkemuka:": "ULES has been trusted to sign Memoranda of Understanding (MoU) and deliver in-house training and TOEFL tests with various leading institutions:", "FKIP & Fakultas Ekonomi Bisnis": "Faculty of Teacher Training & Education and Faculty of Economics & Business", "Fak. Syariah, FEBI & Pascasarjana": "Faculty of Sharia, FEBI & Postgraduate Program", "BPJS Ketenagakerjaan": "BPJS Employment", "Cabang Kota Palopo": "Palopo City Branch", "Cabang Palopo": "Palopo Branch", "KPP Pratama & Perbankan": "Tax Office & Banking", "Kantor Pajak & Bank Sulselbar": "Tax Office & Bank Sulselbar", "Lihat Dokumentasi Kelas, Workshop & Wisuda Peserta": "See Documentation of Classes, Workshops & Participant Graduations", "Ikuti aktivitas terbaru pelatihan in-house, kelas speaking, dan jadwal tes TOEFL ULES melalui kanal media sosial resmi kami.": "Follow the latest in-house training activities, speaking classes, and ULES TOEFL test schedules through our official social media channels.", "Facebook ULES": "ULES Facebook", "Tenaga Pendidik": "Educators", "Pimpinan & Tim Instruktur": "Leadership & Instructor Team", "Dibimbing langsung oleh akademisi dan praktisi pengajaran bahasa Inggris bersertifikasi nasional maupun internasional.": "Guided directly by academics and English teaching practitioners with national and international certifications.", "Founder & Direktur ULES": "Founder & Director of ULES", "Dosen Pendidikan Bahasa Inggris di Universitas Muhammadiyah Palopo dan Kandidat Doktor (Ph.D. Candidate) di": "Lecturer in English Education at Universitas Muhammadiyah Palopo and Ph.D. Candidate at", "dengan fokus riset pembelajaran speaking berbasis kecerdasan buatan (AI). Pemegang sertifikasi pengajaran internasional": "with a research focus on AI-based speaking learning. Holder of international teaching certifications", "Lihat Portofolio Akademik": "View Academic Portfolio", "Penguji lisan bersertifikat Cambridge University (ID: CE39GG) dengan pengalaman panjang sebagai pelatih guru bahasa Inggris dan instruktur": "Cambridge University certified oral examiner (ID: CE39GG) with extensive experience as an English teacher trainer and", "(ESP) perusahaan nasional.": "(ESP) instructor for national companies.", "Lulusan terbaik Pendidikan Bahasa Inggris (IPK 3.87) dengan keahlian khusus pada": "Top graduate in English Education (GPA 3.87) with special expertise in", ", dan pendampingan kelas korporat maupun perguruan tinggi.": ", and mentoring corporate and university classes.", "Tim Pengajar ULES": "ULES Teaching Team", "Instruktur berdedikasi yang mendampingi kelas reguler, privat, kelas anak, hingga program intensif percakapan bahasa Inggris di kampus ULES Palopo.": "Dedicated instructors who support regular, private, and children's classes, as well as intensive English conversation programs at the ULES Palopo campus.", "Lembaga Pendidikan dan Pelatihan Bahasa Inggris resmi di Kota Palopo (NPSN: K5668905). Melayani kursus bahasa Inggris semua jenjang dan penyelenggaraan TOEFL PBT Prediction Test.": "An official English education and training institution in Palopo City (NPSN: K5668905), offering English courses at all levels and TOEFL PBT Prediction Tests.", "Portal Tes TOEFL": "TOEFL Test Portal", "Alamat, Kontak & Media Sosial": "Address, Contact & Social Media", "Kel. Buntu Datu, Kec. Bara, Kota Palopo, Sulawesi Selatan 91958, Indonesia": "Buntu Datu Village, Bara District, Palopo City, South Sulawesi 91958, Indonesia", "+62 852-5588-9883 (WhatsApp Admin)": "+62 852-5588-9883 (Admin WhatsApp)", "Tautan Cepat": "Quick Links", "Profil & Legalitas": "Profile & Legal Status", "9 Program Belajar": "9 Study Programs", "Mitra Kampus & Instansi": "Campus & Institution Partners", "Pendaftaran TOEFL Online": "Online TOEFL Registration"};
+      var META = {
+        id: { title: "Universal London English School (ULES)", desc: "Profil Resmi Lembaga Pendidikan dan Pelatihan Universal London English School (ULES) Kota Palopo - NPSN K5668905. Pusat Kursus Bahasa Inggris & Penyelenggara Tes TOEFL Terpercaya.", fb: "Facebook Resmi ULES", ig: "Instagram Resmi ULES" },
+        en: { title: "Universal London English School (ULES)", desc: "Official profile of Universal London English School (ULES), Palopo City - NPSN K5668905. A trusted English course center and TOEFL test provider.", fb: "Official ULES Facebook", ig: "Official ULES Instagram" }
+      };
+      var nodes = [];
+      var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+        acceptNode: function (n) {
+          var p = n.parentElement;
+          if (!p || p.closest('script,style,#lang-id,#lang-en')) return NodeFilter.FILTER_REJECT;
+          return n.nodeValue.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+        }
+      });
+      while (walker.nextNode()) {
+        var n = walker.currentNode;
+        nodes.push({ node: n, id: n.nodeValue, key: n.nodeValue.trim().replace(/\s+/g, ' ') });
+      }
+      function apply(lang) {
+        document.documentElement.lang = lang;
+        nodes.forEach(function (it) {
+          if (lang === 'en' && EN[it.key]) {
+            var lead = it.id.match(/^\s*/)[0], trail = it.id.match(/\s*$/)[0];
+            it.node.nodeValue = lead + EN[it.key] + trail;
+          } else {
+            it.node.nodeValue = it.id;
+          }
+        });
+        document.title = META[lang].title;
+        var m = document.querySelector('meta[name="description"]');
+        if (m) m.setAttribute('content', META[lang].desc);
+        document.querySelectorAll('[aria-label]').forEach(function (el) {
+          var v = el.getAttribute('aria-label');
+          if (v.indexOf('Facebook') !== -1) el.setAttribute('aria-label', META[lang].fb);
+          if (v.indexOf('Instagram') !== -1) el.setAttribute('aria-label', META[lang].ig);
+        });
+        ['id', 'en'].forEach(function (l) {
+          var b = document.getElementById('lang-' + l);
+          var active = l === lang;
+          b.classList.toggle('bg-navy-900', active);
+          b.classList.toggle('text-white', active);
+          b.classList.toggle('text-slate-500', !active);
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+        try { localStorage.setItem('ulesLang', lang); } catch (e) {}
+      }
+      document.getElementById('lang-id').addEventListener('click', function () { apply('id'); });
+      document.getElementById('lang-en').addEventListener('click', function () { apply('en'); });
+      var saved = 'id';
+      try { saved = localStorage.getItem('ulesLang') || 'id'; } catch (e) {}
+      apply(saved === 'en' ? 'en' : 'id');
+    })();
   </script>
 </body>
 </html>
